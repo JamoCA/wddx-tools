@@ -1,0 +1,9 @@
+# build output
+/dist/
+*.exe
+*.wlx64
+*.h
+
+# local / editor
+*.log
+.DS_Store
